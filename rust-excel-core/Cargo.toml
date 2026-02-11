@@ -1,0 +1,21 @@
+[package]
+name = "rust-excel-core"
+version = "0.1.0"
+edition = "2021"
+description = "Read, write, and modify Excel (.xlsx) files"
+license = "MIT"
+
+[dependencies]
+umya-spreadsheet = "2.3"
+calamine = "0.26"
+rust_xlsxwriter = "0.79"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "performance"
+harness = false

@@ -1,0 +1,3 @@
+[workspace]
+members = ["rust-excel-core", "rust-excel-api"]
+resolver = "2"
